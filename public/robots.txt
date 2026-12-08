@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nuxt-ssr-necpoctt.vercel.app/sitemap.xml
