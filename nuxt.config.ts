@@ -13,7 +13,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'zh-Hant-TW' },
-      meta: [{ name: 'author', content: '廖哲皓 Howard Liao' }],
+      meta: [
+        { name: 'author', content: '廖哲皓 Howard Liao' },
+        { name: 'google-site-verification', content: '0E98jY6O5tkovSJRyuQf4rmvoRGx3W8EUmng4wB_yiE' },
+      ],
     },
   },
 
